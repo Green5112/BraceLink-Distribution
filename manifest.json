@@ -1,68 +1,68 @@
 ﻿{
     "schema_version":  1,
-    "latest_version":  "2.3.8",
+    "latest_version":  "2.4.0",
     "global_auto_update":  true,
-    "download_base_url":  "https://github.com/Green5112/BraceLink-Distribution/releases/download/v2.3.8/",
+    "download_base_url":  "https://github.com/Green5112/BraceLink-Distribution/releases/download/v2.4.0/",
     "builds":  {
                    "2019":  {
                                 "working_file":  "BraceLink_R19.dll",
-                                "working_sha256":  "07a5b8bcfff9a5793bbbcee74079705d44f7dbbaff532207eebdf18dac2d47ea",
+                                "working_sha256":  "76286059cbaa119bb3bd5f5ba4e6153077e5701f737b0b64d21108045d9e584f",
                                 "nw_file":  "BraceLink_R19_NW.dll",
-                                "nw_sha256":  "936a7de4137741a4e726b5a141affd8091330190b865490bf542a1487c847f46"
+                                "nw_sha256":  "e7a7c45fcb569c04567254b4027f5a511578b3c2d915e7f999413e6888121f17"
                             },
                    "2020":  {
                                 "working_file":  "BraceLink_R20.dll",
-                                "working_sha256":  "2aae7ab7b8a83f45a936115020a34a99bbc6fa2d93b436bcbab0a0304c18787b",
+                                "working_sha256":  "567a7a42e114fb4fe988ebd42d4086fc37b6662b81e3a1666d0c3961f42e539b",
                                 "nw_file":  "BraceLink_R20_NW.dll",
-                                "nw_sha256":  "935cef9b87bfb2f87ff5fcfdc1cfd4e6823513e2c49131bd41623fc5773a137c"
+                                "nw_sha256":  "d4bcbef620c2d43a16b0b5ac5f8f4b3db5d2b26407baff68fa85b3ef6b1aeecf"
                             },
                    "2021":  {
                                 "working_file":  "BraceLink_R21.dll",
-                                "working_sha256":  "4928fcaf980fdb238da0d223b848f467fce1f74e66c794d403d67d2b5c40dc17",
+                                "working_sha256":  "7df10c0d7b44721c6311cdf4ce0e95cd8f57864832d049d731c9da2607488e2c",
                                 "nw_file":  "BraceLink_R21_NW.dll",
-                                "nw_sha256":  "1e6d73bce6f5ef1fc665731021abc32e6c40b08f538017be411967462992d09e"
+                                "nw_sha256":  "9c9aa42e5d0512c604692ed5c7563f8463fe17a4a5891a596018e15249fe1483"
                             },
                    "2022":  {
                                 "working_file":  "BraceLink_R22.dll",
-                                "working_sha256":  "a6a7e0dd4bffc39aec991939bd39e9b155de113f10025080bb786cb11bd85bbd",
+                                "working_sha256":  "cf76dee8d482d74806220fd84ea430a92c1e19d47958e90929612f39e43b00ee",
                                 "nw_file":  "BraceLink_R22_NW.dll",
-                                "nw_sha256":  "785929a4aceac87390d4a38add73f01bbf69329607ec68920310153731c1737e"
+                                "nw_sha256":  "3d8f77f27019131ef4a981f8aeda4efc46700970f19c6e95c832191cc1bbfb6f"
                             },
                    "2023":  {
                                 "working_file":  "BraceLink_R23.dll",
-                                "working_sha256":  "4f9dc7750708c4502722ca926ed40246a2b312d04f4a521e6d01ee04d9cd3df7",
+                                "working_sha256":  "004c6358e312d23ccf4155366ce9ae4c0b0ca48ebfcb5693f804039d779e9e5b",
                                 "nw_file":  "BraceLink_R23_NW.dll",
-                                "nw_sha256":  "58971dced25c4fbfe6df64985ab701e82321433614c43d4f44a82afefeafcd18"
+                                "nw_sha256":  "515fdc7769155c7fa675a4af45f3485ab7f2c968b8f52fae8527198a4559384a"
                             },
                    "2024":  {
                                 "working_file":  "BraceLink_R24.dll",
-                                "working_sha256":  "d942f9ae886f261c0198efc061c659945b5a7ce159006f24f1d83b1858b0e83c",
+                                "working_sha256":  "103c68d509b085775bfab9ca0e910e9fa6b47287a998dacdc7df42cec5d36c74",
                                 "nw_file":  "BraceLink_R24_NW.dll",
-                                "nw_sha256":  "1d21401b66f90adba852f68a315d140adebeff70cd6a508dc4370680e94bc714"
+                                "nw_sha256":  "11dcd176f8fb7e5e2770c49cb680670947b740fb5286c1e7cf6f613323b66bf5"
                             },
                    "2025":  {
                                 "working_file":  "BraceLink_R25.dll",
-                                "working_sha256":  "4dec61e5fcf6d666995013453b202ac4d295d238325e54e7045eda0edc5da901",
+                                "working_sha256":  "39da897191b7e78a55cf57d8a63bf7545e12967eb780d5a147464d3a8900af71",
                                 "nw_file":  "BraceLink_R25_NW.dll",
-                                "nw_sha256":  "35de819c6e5c1c144d081554952925d6cdd0c3d0032878a41b2c4b1273382a89"
+                                "nw_sha256":  "b04f3f58b85ac10ec2dca8c592531f382cd852905b8b81eb9ecfb2d57e7a967e"
                             },
                    "2026":  {
                                 "working_file":  "BraceLink_R26.dll",
-                                "working_sha256":  "b8b3154b62cf57abe52ec854316e850a88d76f1b32d9615995dd3e05af288e2a",
+                                "working_sha256":  "f3c90331d073014937de7ad8454023e6093a7bc1b690663827ca50bac0c2ecd7",
                                 "nw_file":  "BraceLink_R26_NW.dll",
-                                "nw_sha256":  "da813dfe1a611f88da64cdaa1d5c8831a02db4a137fa0f5f726fcaab0b4f7eca"
+                                "nw_sha256":  "4e24e33998db4521e9fdb71551ac0bfb952f1b97c6a6e8b626e1c20abe40eb9a"
                             },
                    "2027":  {
                                 "working_file":  "BraceLink_R27.dll",
-                                "working_sha256":  "36610970306836462e598a9960a60617d42b3d36e866925236209f9cad7b2db9",
+                                "working_sha256":  "4397a51a51b061ce8e50d4f4870faf9f641981f86b05e1b9a4b6105ed7ca494e",
                                 "nw_file":  "BraceLink_R27_NW.dll",
-                                "nw_sha256":  "2a12bfb1048fca353d42960658499f481b01f21996a4afac18360c725d6ad809"
+                                "nw_sha256":  "f116af8bf1132e56333b0d16d88904673138618171df3c1b46bdf5adb8340ee4"
                             },
                    "2028":  {
                                 "working_file":  "BraceLink_R28.dll",
-                                "working_sha256":  "dcc3e1ae3fb677864faa6744dbbab6c3809c0ceb21989abef895bdc69bdfbe06",
+                                "working_sha256":  "7f1c65ba4652bac02f3df3097e4f3995b20213ace5e7ecac7e20a8b2b00666a8",
                                 "nw_file":  "BraceLink_R28_NW.dll",
-                                "nw_sha256":  "9d63a1ac803c9b5baf39220aa5e4ffcb56b96660413a6d477a21d9dcc6807d6f"
+                                "nw_sha256":  "3fa1db18e1a5e626d0fdbceb637b715a9fba0056ac758bc99fd02cc157178237"
                             }
                },
     "clients":  {
