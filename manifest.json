@@ -1,138 +1,143 @@
-﻿{
-    "schema_version":  1,
-    "latest_version":  "2.4.0",
-    "global_auto_update":  true,
-    "download_base_url":  "https://github.com/Green5112/BraceLink-Distribution/releases/download/v2.4.0/",
-    "builds":  {
-                   "2019":  {
-                                "working_file":  "BraceLink_R19.dll",
-                                "working_sha256":  "76286059cbaa119bb3bd5f5ba4e6153077e5701f737b0b64d21108045d9e584f",
-                                "nw_file":  "BraceLink_R19_NW.dll",
-                                "nw_sha256":  "e7a7c45fcb569c04567254b4027f5a511578b3c2d915e7f999413e6888121f17"
-                            },
-                   "2020":  {
-                                "working_file":  "BraceLink_R20.dll",
-                                "working_sha256":  "567a7a42e114fb4fe988ebd42d4086fc37b6662b81e3a1666d0c3961f42e539b",
-                                "nw_file":  "BraceLink_R20_NW.dll",
-                                "nw_sha256":  "d4bcbef620c2d43a16b0b5ac5f8f4b3db5d2b26407baff68fa85b3ef6b1aeecf"
-                            },
-                   "2021":  {
-                                "working_file":  "BraceLink_R21.dll",
-                                "working_sha256":  "7df10c0d7b44721c6311cdf4ce0e95cd8f57864832d049d731c9da2607488e2c",
-                                "nw_file":  "BraceLink_R21_NW.dll",
-                                "nw_sha256":  "9c9aa42e5d0512c604692ed5c7563f8463fe17a4a5891a596018e15249fe1483"
-                            },
-                   "2022":  {
-                                "working_file":  "BraceLink_R22.dll",
-                                "working_sha256":  "cf76dee8d482d74806220fd84ea430a92c1e19d47958e90929612f39e43b00ee",
-                                "nw_file":  "BraceLink_R22_NW.dll",
-                                "nw_sha256":  "3d8f77f27019131ef4a981f8aeda4efc46700970f19c6e95c832191cc1bbfb6f"
-                            },
-                   "2023":  {
-                                "working_file":  "BraceLink_R23.dll",
-                                "working_sha256":  "004c6358e312d23ccf4155366ce9ae4c0b0ca48ebfcb5693f804039d779e9e5b",
-                                "nw_file":  "BraceLink_R23_NW.dll",
-                                "nw_sha256":  "515fdc7769155c7fa675a4af45f3485ab7f2c968b8f52fae8527198a4559384a"
-                            },
-                   "2024":  {
-                                "working_file":  "BraceLink_R24.dll",
-                                "working_sha256":  "103c68d509b085775bfab9ca0e910e9fa6b47287a998dacdc7df42cec5d36c74",
-                                "nw_file":  "BraceLink_R24_NW.dll",
-                                "nw_sha256":  "11dcd176f8fb7e5e2770c49cb680670947b740fb5286c1e7cf6f613323b66bf5"
-                            },
-                   "2025":  {
-                                "working_file":  "BraceLink_R25.dll",
-                                "working_sha256":  "39da897191b7e78a55cf57d8a63bf7545e12967eb780d5a147464d3a8900af71",
-                                "nw_file":  "BraceLink_R25_NW.dll",
-                                "nw_sha256":  "b04f3f58b85ac10ec2dca8c592531f382cd852905b8b81eb9ecfb2d57e7a967e"
-                            },
-                   "2026":  {
-                                "working_file":  "BraceLink_R26.dll",
-                                "working_sha256":  "f3c90331d073014937de7ad8454023e6093a7bc1b690663827ca50bac0c2ecd7",
-                                "nw_file":  "BraceLink_R26_NW.dll",
-                                "nw_sha256":  "4e24e33998db4521e9fdb71551ac0bfb952f1b97c6a6e8b626e1c20abe40eb9a"
-                            },
-                   "2027":  {
-                                "working_file":  "BraceLink_R27.dll",
-                                "working_sha256":  "4397a51a51b061ce8e50d4f4870faf9f641981f86b05e1b9a4b6105ed7ca494e",
-                                "nw_file":  "BraceLink_R27_NW.dll",
-                                "nw_sha256":  "f116af8bf1132e56333b0d16d88904673138618171df3c1b46bdf5adb8340ee4"
-                            },
-                   "2028":  {
-                                "working_file":  "BraceLink_R28.dll",
-                                "working_sha256":  "7f1c65ba4652bac02f3df3097e4f3995b20213ace5e7ecac7e20a8b2b00666a8",
-                                "nw_file":  "BraceLink_R28_NW.dll",
-                                "nw_sha256":  "3fa1db18e1a5e626d0fdbceb637b715a9fba0056ac758bc99fd02cc157178237"
-                            }
-               },
-    "clients":  {
-                    "DEFAULT":  {
-                                    "policy":  "active"
-                                },
-                    "KHALEDRG-257B-DA03-E065-C755":  {
-                                                         "policy":  "nw",
-                                                         "user":  "KHALEDRG\\khale",
-                                                         "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                     },
-                    "KHALEDRG-55A02D92":  {
-                                              "policy":  "nw",
-                                              "user":  "KHALEDRG\\khale",
-                                              "updatedAt":  "2026-10-18T23:07:59.051Z"
-                                          },
-                    "DESKTOP-NGFA0SA-C896739E":  {
-                                                     "policy":  "nw",
-                                                     "user":  "DESKTOP-NGFA0SA\\KhaledCCccc",
-                                                     "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                 },
-                    "JOLT036-4DBE-FF04-AD38-F532":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\khamdan",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "JOLT029-F541-9613-50AE-1819":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\sloiy",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "JOWS003-2C3F-F5D9-14E4-B325":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\fherbawi",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "CHWS032-D923-4DBB-CC63-55DE":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\memad",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "JOWS002-8FEF-F5D9-095D-AD89":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\shihi",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "LMLT111-0202-24F7-A61E-9884":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\aallan",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "JOLT011-F599-957B-8F0A-AC3C":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\oawawdeh",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "JOLT056-9C31-FF04-AD38-F14F":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\salali",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "CHLT041-14C2-24F7-A61E-B627":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\rnsour",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    },
-                    "JOWS007-A852-172C-14E4-1BCD":  {
-                                                        "policy":  "active",
-                                                        "user":  "TCS\\ytiti",
-                                                        "updatedAt":  "2026-11-26T13:08:43.882Z"
-                                                    }
-                }
+{
+    "schema_version": 1,
+    "latest_version": "2.4.0",
+    "global_auto_update": true,
+    "download_base_url": "https://github.com/Green5112/BraceLink-Distribution/releases/download/v2.4.0/",
+    "builds": {
+        "2019": {
+            "working_file": "BraceLink_R19.dll",
+            "working_sha256": "76286059cbaa119bb3bd5f5ba4e6153077e5701f737b0b64d21108045d9e584f",
+            "nw_file": "BraceLink_R19_NW.dll",
+            "nw_sha256": "e7a7c45fcb569c04567254b4027f5a511578b3c2d915e7f999413e6888121f17"
+        },
+        "2020": {
+            "working_file": "BraceLink_R20.dll",
+            "working_sha256": "567a7a42e114fb4fe988ebd42d4086fc37b6662b81e3a1666d0c3961f42e539b",
+            "nw_file": "BraceLink_R20_NW.dll",
+            "nw_sha256": "d4bcbef620c2d43a16b0b5ac5f8f4b3db5d2b26407baff68fa85b3ef6b1aeecf"
+        },
+        "2021": {
+            "working_file": "BraceLink_R21.dll",
+            "working_sha256": "7df10c0d7b44721c6311cdf4ce0e95cd8f57864832d049d731c9da2607488e2c",
+            "nw_file": "BraceLink_R21_NW.dll",
+            "nw_sha256": "9c9aa42e5d0512c604692ed5c7563f8463fe17a4a5891a596018e15249fe1483"
+        },
+        "2022": {
+            "working_file": "BraceLink_R22.dll",
+            "working_sha256": "cf76dee8d482d74806220fd84ea430a92c1e19d47958e90929612f39e43b00ee",
+            "nw_file": "BraceLink_R22_NW.dll",
+            "nw_sha256": "3d8f77f27019131ef4a981f8aeda4efc46700970f19c6e95c832191cc1bbfb6f"
+        },
+        "2023": {
+            "working_file": "BraceLink_R23.dll",
+            "working_sha256": "004c6358e312d23ccf4155366ce9ae4c0b0ca48ebfcb5693f804039d779e9e5b",
+            "nw_file": "BraceLink_R23_NW.dll",
+            "nw_sha256": "515fdc7769155c7fa675a4af45f3485ab7f2c968b8f52fae8527198a4559384a"
+        },
+        "2024": {
+            "working_file": "BraceLink_R24.dll",
+            "working_sha256": "103c68d509b085775bfab9ca0e910e9fa6b47287a998dacdc7df42cec5d36c74",
+            "nw_file": "BraceLink_R24_NW.dll",
+            "nw_sha256": "11dcd176f8fb7e5e2770c49cb680670947b740fb5286c1e7cf6f613323b66bf5"
+        },
+        "2025": {
+            "working_file": "BraceLink_R25.dll",
+            "working_sha256": "39da897191b7e78a55cf57d8a63bf7545e12967eb780d5a147464d3a8900af71",
+            "nw_file": "BraceLink_R25_NW.dll",
+            "nw_sha256": "b04f3f58b85ac10ec2dca8c592531f382cd852905b8b81eb9ecfb2d57e7a967e"
+        },
+        "2026": {
+            "working_file": "BraceLink_R26.dll",
+            "working_sha256": "f3c90331d073014937de7ad8454023e6093a7bc1b690663827ca50bac0c2ecd7",
+            "nw_file": "BraceLink_R26_NW.dll",
+            "nw_sha256": "4e24e33998db4521e9fdb71551ac0bfb952f1b97c6a6e8b626e1c20abe40eb9a"
+        },
+        "2027": {
+            "working_file": "BraceLink_R27.dll",
+            "working_sha256": "4397a51a51b061ce8e50d4f4870faf9f641981f86b05e1b9a4b6105ed7ca494e",
+            "nw_file": "BraceLink_R27_NW.dll",
+            "nw_sha256": "f116af8bf1132e56333b0d16d88904673138618171df3c1b46bdf5adb8340ee4"
+        },
+        "2028": {
+            "working_file": "BraceLink_R28.dll",
+            "working_sha256": "7f1c65ba4652bac02f3df3097e4f3995b20213ace5e7ecac7e20a8b2b00666a8",
+            "nw_file": "BraceLink_R28_NW.dll",
+            "nw_sha256": "3fa1db18e1a5e626d0fdbceb637b715a9fba0056ac758bc99fd02cc157178237"
+        }
+    },
+    "clients": {
+        "DEFAULT": {
+            "policy": "active"
+        },
+        "KHALEDRG-257B-DA03-E065-C755": {
+            "policy": "nw",
+            "user": "KHALEDRG\\khale",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "KHALEDRG-55A02D92": {
+            "policy": "nw",
+            "user": "KHALEDRG\\khale",
+            "updatedAt": "2026-10-18T23:07:59.051Z"
+        },
+        "DESKTOP-NGFA0SA-C896739E": {
+            "policy": "nw",
+            "user": "DESKTOP-NGFA0SA\\KhaledCCccc",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOLT036-4DBE-FF04-AD38-F532": {
+            "policy": "active",
+            "user": "TCS\\khamdan",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOLT029-F541-9613-50AE-1819": {
+            "policy": "active",
+            "user": "TCS\\sloiy",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOWS003-2C3F-F5D9-14E4-B325": {
+            "policy": "active",
+            "user": "TCS\\fherbawi",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "CHWS032-D923-4DBB-CC63-55DE": {
+            "policy": "active",
+            "user": "TCS\\memad",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOWS002-8FEF-F5D9-095D-AD89": {
+            "policy": "active",
+            "user": "TCS\\shihi",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "LMLT111-0202-24F7-A61E-9884": {
+            "policy": "active",
+            "user": "TCS\\aallan",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOLT011-F599-957B-8F0A-AC3C": {
+            "policy": "active",
+            "user": "TCS\\oawawdeh",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOLT056-9C31-FF04-AD38-F14F": {
+            "policy": "active",
+            "user": "TCS\\salali",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "CHLT041-14C2-24F7-A61E-B627": {
+            "policy": "active",
+            "user": "TCS\\rnsour",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOWS007-A852-172C-14E4-1BCD": {
+            "policy": "active",
+            "user": "TCS\\ytiti",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        },
+        "JOLT026-542E-9613-50AE-C042": {
+            "policy": "active",
+            "user": "TCS\\shihi",
+            "updatedAt": "2026-12-27T06:55:29.901Z"
+        }
+    }
 }
